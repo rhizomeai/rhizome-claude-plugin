@@ -1,0 +1,10 @@
+{
+  "name": "rhizome-ai",
+  "version": "0.1.0",
+  "description": "Cited answers to life-science regulatory questions from the documents of FDA, EMA, PMDA, Health Canada and other regulators, through the Rhizome AI connector.",
+  "author": { "name": "Rhizome AI", "url": "https://rhizomeai.com" },
+  "homepage": "https://rhizomeai.com",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://rhizomeai.com/privacypolicy",
+  "icon": ".claude-plugin/icon.png"
+}
