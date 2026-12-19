@@ -1,6 +1,6 @@
 ---
 name: biotech-asset-dossier
-description: "Build a cited regulatory dossier on one drug, biologic, drug target or competitor asset with Rhizome AI: approvals, review findings, labels, designations, pivotal trials, complete response letters, inspections, patents and exclusivities, SEC filings. Delivered as a Word brief with an optional Excel tracker, written for a regulatory strategy, clinical development, BD/investor or CMC/QA reader. Use when the user asks for a dossier, profile, brief, deep dive or competitive write-up on a named asset, competitor product or target, e.g. \"dossier on tirzepatide\" or \"competitor brief on KRAS G12C inhibitors for our BD team\". Not for a single regulatory question, and not for medical devices."
+description: "Build a cited regulatory dossier on one drug, biologic, drug target or competitor asset with Rhizome AI: approvals, review findings, labels, designations, pivotal trials, complete response letters, inspections, patents and exclusivities, SEC filings. Delivered as a Word brief with an optional Excel tracker, written for a regulatory strategy, clinical development, BD/investor or CMC/QA reader. Use when the user asks for a dossier, profile, brief, deep dive, competitive intelligence or everything regulators have published on a named asset, competitor product, target or mechanism, e.g. \"dossier on tirzepatide\" or \"competitor brief on KRAS G12C inhibitors for our BD team\". Not for a single regulatory question."
 ---
 
 # Biotech asset dossier

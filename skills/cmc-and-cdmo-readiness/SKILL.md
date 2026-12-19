@@ -1,6 +1,6 @@
 ---
 name: cmc-and-cdmo-readiness
-description: "Check a drug or biologic manufacturing site's or CDMO's FDA compliance record, or a modality's CMC readiness, with Rhizome AI: Form 483 observations, inspection classifications, warning letters and recalls for a named site, company or FEI number, plus the recurring themes that escalate from 483s to warning letters, CAPA precedent, inactive ingredient limits and ICH Q and PIC/S expectations. Use for CDMO due diligence, supplier qualification, pre-approval inspection readiness, or questions like \"what does FDA cite in AAV manufacturing\". Not for medical device manufacturing."
+description: "Check a drug or biologic manufacturing site's or CDMO's FDA compliance record, or a modality's CMC readiness, with Rhizome AI: Form 483 observations, inspection classifications, warning letters and recalls for a named site, company or FEI number, plus the recurring themes that escalate from 483s to warning letters, CAPA precedent, inactive ingredient limits and ICH Q and PIC/S expectations. Use for CDMO due diligence, supplier qualification, pre-approval inspection readiness, or questions like \"what does FDA cite in AAV manufacturing\"."
 ---
 
 # CMC and CDMO readiness

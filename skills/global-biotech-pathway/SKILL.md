@@ -1,6 +1,6 @@
 ---
 name: global-biotech-pathway
-description: "Plan a multi-country clinical trial or global registration for a drug or biologic with Rhizome AI: per country, the CTA/IND route, ethics review, gene technology and human genetic resources rules, expedited and orphan designations, pediatric obligations, bridging or ethnic data needs and timelines, with the differences between regulators highlighted, as an Excel matrix. Use when the user asks to compare regulatory requirements across two or more countries for a multi-regional trial or an NDA/BLA/MAA filing strategy. Not for one country's single rule, and not for medical devices."
+description: "Plan a multi-country clinical trial or global registration for a drug or biologic with Rhizome AI: per country, the CTA/IND route, ethics review, gene technology and human genetic resources rules, expedited and orphan designations, pediatric obligations, bridging or ethnic data needs and timelines, with the differences between regulators highlighted, as an Excel matrix. Use when the user asks to compare regulatory requirements across two or more countries for a multi-regional trial or an NDA/BLA/MAA filing strategy. Not for one country's single rule."
 ---
 
 # Global biotech pathway
