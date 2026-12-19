@@ -15,6 +15,8 @@ Ask Claude about drug, biologic and medical device approvals, 510(k), De Novo an
   - **`global-biotech-pathway`**: a country-by-country matrix for a multi-regional trial or global registration.
   - **`cmc-and-cdmo-readiness`**: a manufacturing site's FDA compliance record, or what regulators cite for a modality's manufacturing.
   - **`biotech-watchlist-and-briefing`**: sets up Rhizome alerts for a portfolio or competitor set, triages new matches and writes a periodic briefing.
+  - **`indication-landscape-initiate`**: approved and clinical-stage assets in one indication, as a Word report with an Excel pipeline tracker.
+  - **`505b2-and-biosimilar-pack`**: patents, exclusivities, product-specific guidances, PTAB challenges, excipient limits and bridging precedent for a 505(b)(2) or biosimilar program against a named reference product.
 
 ## Setup
 
