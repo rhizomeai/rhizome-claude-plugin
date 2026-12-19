@@ -11,6 +11,7 @@ TOOLS=" rhizome_alert_create rhizome_alert_delete rhizome_alert_event_list rhizo
 CHATGPT_MAX_NAME=27
 DESCRIPTION_MAX=1024
 MAX_LINES=500
+ONE_QUOTED_LINE='^"([^"\\]|\\.)*"$'
 
 errors=0
 fail() { echo "ERROR $1"; errors=$((errors + 1)); }
@@ -18,8 +19,10 @@ fail() { echo "ERROR $1"; errors=$((errors + 1)); }
 for file in skills/*/SKILL.md; do
   dir=$(basename "$(dirname "$file")")
   name=$(sed -n '2,/^---$/s/^name: *//p' "$file")
-  description=$(sed -n '2,/^---$/s/^description: *//p' "$file" | sed -e 's/^"//' -e 's/"$//' -e 's/\\"/"/g')
+  quoted_description=$(sed -n '2,/^---$/s/^description: *//p' "$file")
+  description=$(sed -e 's/^"//' -e 's/"$//' -e 's/\\"/"/g' <<< "$quoted_description")
 
+  [[ "$quoted_description" =~ $ONE_QUOTED_LINE ]] || fail "$file: description must be one double-quoted line, with inner quotes written \\\""
   [[ "$name" == "$dir" ]] || fail "$file: name '$name' differs from its folder '$dir'"
   [[ "$name" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ && ${#name} -le 64 ]] || fail "$file: name must be lowercase words joined by single hyphens, 64 characters at most"
   (( ${#name} <= CHATGPT_MAX_NAME )) || echo "WARN  $file: name is ${#name} characters; ChatGPT plugins allow $CHATGPT_MAX_NAME"
