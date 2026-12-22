@@ -7,8 +7,7 @@ Ask Claude about drug, biologic and medical device approvals, 510(k), De Novo an
 ## What's included
 
 - **Rhizome AI connector**: Rhizome's remote MCP server at `https://rhizomeai.com/api/mcp`.
-- **`rhizome-regulatory-research` skill**: tells Claude when to use Rhizome (regulatory questions, before web search) and how to call it.
-- Biotech skills, each a workflow over the same connector:
+- Biotech skills, each a workflow over the connector:
   - **`biotech-asset-dossier`**: a cited dossier on a drug, target or competitor asset, as a Word brief with an optional Excel tracker.
   - **`endpoint-and-trial-precedent`**: endpoints, estimands, comparators and other trial design choices regulators accepted or rejected, with an optional check of your draft protocol.
   - **`agency-meeting-and-crl-prep`**: a prep pack for an FDA or EMA meeting, from the issues raised in complete response letters, refusals and advisory committees for comparable products.
