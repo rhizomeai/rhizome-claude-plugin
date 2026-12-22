@@ -8,11 +8,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      # Checks every skills/*/SKILL.md against the skill limits, the Rhizome MCP
-      # tool names and the directories' content rules. Inline because the plugin
-      # directory accepts no script files from unverified organizations.
       - name: Check skills
         shell: bash
+        working-directory: rhizome-ai
         run: |
           set -euo pipefail
           export LC_ALL=en_US.UTF-8
