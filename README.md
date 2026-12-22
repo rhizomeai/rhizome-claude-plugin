@@ -30,7 +30,7 @@ Ask Claude about drug, biologic and medical device approvals, 510(k), De Novo an
 
 ## Checking a skill
 
-`scripts/check-skills.sh` checks every skill's name, description length, the Rhizome tools it names, and wording the plugin directories reject. CI runs it on every pull request.
+CI (`.github/workflows/check-skills.yml`) checks every skill's name, description length, the Rhizome tools it names, and wording the plugin directories reject, on every pull request.
 
 ## Privacy
 
